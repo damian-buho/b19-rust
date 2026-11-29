@@ -23,6 +23,7 @@ Rust toolchain image. Used as builder for minijinja, gleam, nginx (acme module),
 - `CARGO_INSTALL_ROOT="/usr/local"` (system-wide binaries)
 - `CARGO_INCREMENTAL=0`, `CARGO_REGISTRIES_CRATES_IO_PROTOCOL=sparse`
 - sccache via `RUSTC_WRAPPER`; intercepts `rustc`
+- `mold` linked as `/usr/bin/ld` from a pinned release (`deps/mold/`, `base/post/300-install-mold.sh`); any non-empty `B19_BUILD_DISABLE_MOLD` keeps the system linker
 - RUSTFLAGS probed per-flag per arch (17 CPU feature flags on amd64)
 - `install-from-cargo` tool — reads `cargo.deps` dep file, calls `cargo install --locked`
 - `build-rust-from-deps` tool — reads `build.cargo.deps`, cross-builds for all arches in `B19_RUST_CROSS_TARGETS`

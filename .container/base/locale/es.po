@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: b19-rust\n"
 "Report-Msgid-Bugs-To: https://github.com/damian-buho/b19-rust/issues\n"
-"POT-Creation-Date: 2026-10-30 22:10+0000\n"
+"POT-Creation-Date: 2026-11-29 23:51+0000\n"
 "PO-Revision-Date: 2026-02-18 00:00+0000\n"
 "Last-Translator: b19 team\n"
 "Language-Team: Spanish\n"
@@ -64,23 +64,23 @@ msgstr "Instalar"
 msgid "Remove"
 msgstr "Eliminar"
 
-#: .container/base/tools.d/setup-build:83
+#: .container/base/tools.d/setup-build:84
 msgid "Create sccache cache directory"
 msgstr "Crear directorio de caché sccache"
 
-#: .container/base/tools.d/setup-build:86
+#: .container/base/tools.d/setup-build:87
 msgid "Compile cache: sccache + remote (%s)"
 msgstr "Caché de compilación: sccache + remoto (%s)"
 
-#: .container/base/tools.d/setup-build:95
+#: .container/base/tools.d/setup-build:96
 msgid "Compile cache: sccache (%s)"
 msgstr "Caché de compilación: sccache (%s)"
 
-#: .container/base/tools.d/setup-build:100
+#: .container/base/tools.d/setup-build:101
 msgid "Compile cache: %s"
 msgstr "Caché de compilación: %s"
 
-#: .container/base/tools.d/setup-build:103
+#: .container/base/tools.d/setup-build:104
 msgid "%s does not support Rust, disabling compile cache"
 msgstr "%s no soporta Rust, desactivando caché de compilación"
 
@@ -93,6 +93,7 @@ msgid "ccache does not support Rust, disabling compile cache"
 msgstr "ccache no soporta Rust, desactivando caché de compilación"
 
 #: .container/base/build.d/base/post/050-install-compile-cache.sh:23
+#: .container/base/build.d/base/post/300-install-mold.sh:14
 #: .container/base/build.d/base/post/500-install-rust.sh:14
 #: .container/base/build.d/base/post/500-install-rust.sh:36
 #: .container/base/build.d/base/post/500-install-rust.sh:60
@@ -102,6 +103,19 @@ msgstr "Extraer %s"
 #: .container/base/build.d/base/post/050-install-compile-cache.sh:29
 msgid "Install sccache"
 msgstr "Instalar sccache"
+
+#: .container/base/build.d/base/post/300-install-mold.sh:24
+msgid "B19_BUILD_DISABLE_MOLD=%s, keeping the system linker"
+msgstr "B19_BUILD_DISABLE_MOLD=%s, se mantiene el enlazador del sistema"
+
+#: .container/base/build.d/base/post/300-install-mold.sh:28
+#: .container/base/build.d/base/post/300-install-mold.sh:31
+msgid "Link mold as %s"
+msgstr "Enlazar mold como %s"
+
+#: .container/base/build.d/base/post/300-install-mold.sh:35
+msgid "LD says: %s"
+msgstr "LD dice: %s"
 
 #: .container/base/build.d/base/post/500-install-rust.sh:20
 msgid "Install"

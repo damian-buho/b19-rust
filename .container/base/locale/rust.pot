@@ -4,9 +4,9 @@
 # SPDX-License-Identifier: MIT
 msgid ""
 msgstr ""
-"Project-Id-Version: rust 0.6.2-3-gb198631\n"
+"Project-Id-Version: rust 0.6.11-7-g3b50a10\n"
 "Report-Msgid-Bugs-To: https://github.com/damian-buho/b19-rust/issues\n"
-"POT-Creation-Date: 2026-10-30 22:10+0000\n"
+"POT-Creation-Date: 2026-11-29 23:51+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -63,23 +63,23 @@ msgstr ""
 msgid "Remove"
 msgstr ""
 
-#: .container/base/tools.d/setup-build:83
+#: .container/base/tools.d/setup-build:84
 msgid "Create sccache cache directory"
 msgstr ""
 
-#: .container/base/tools.d/setup-build:86
+#: .container/base/tools.d/setup-build:87
 msgid "Compile cache: sccache + remote (%s)"
 msgstr ""
 
-#: .container/base/tools.d/setup-build:95
+#: .container/base/tools.d/setup-build:96
 msgid "Compile cache: sccache (%s)"
 msgstr ""
 
-#: .container/base/tools.d/setup-build:100
+#: .container/base/tools.d/setup-build:101
 msgid "Compile cache: %s"
 msgstr ""
 
-#: .container/base/tools.d/setup-build:103
+#: .container/base/tools.d/setup-build:104
 msgid "%s does not support Rust, disabling compile cache"
 msgstr ""
 
@@ -92,6 +92,7 @@ msgid "ccache does not support Rust, disabling compile cache"
 msgstr ""
 
 #: .container/base/build.d/base/post/050-install-compile-cache.sh:23
+#: .container/base/build.d/base/post/300-install-mold.sh:14
 #: .container/base/build.d/base/post/500-install-rust.sh:14
 #: .container/base/build.d/base/post/500-install-rust.sh:36
 #: .container/base/build.d/base/post/500-install-rust.sh:60
@@ -100,6 +101,19 @@ msgstr ""
 
 #: .container/base/build.d/base/post/050-install-compile-cache.sh:29
 msgid "Install sccache"
+msgstr ""
+
+#: .container/base/build.d/base/post/300-install-mold.sh:24
+msgid "B19_BUILD_DISABLE_MOLD=%s, keeping the system linker"
+msgstr ""
+
+#: .container/base/build.d/base/post/300-install-mold.sh:28
+#: .container/base/build.d/base/post/300-install-mold.sh:31
+msgid "Link mold as %s"
+msgstr ""
+
+#: .container/base/build.d/base/post/300-install-mold.sh:35
+msgid "LD says: %s"
 msgstr ""
 
 #: .container/base/build.d/base/post/500-install-rust.sh:20
