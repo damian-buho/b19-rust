@@ -533,3 +533,5 @@ depends on an upstream release, or the advisory does not apply to this project):
 | [CVE-2026-99804](https://nvd.nist.gov/vuln/detail/CVE-2026-99804) | unfixable kernel headers in linux-libc-dev (no fix published) |
 | [CVE-2026-100074](https://nvd.nist.gov/vuln/detail/CVE-2026-100074) | unfixable kernel headers in linux-libc-dev (no fix published) |
 | [CVE-2026-100081](https://nvd.nist.gov/vuln/detail/CVE-2026-100081) | unfixable kernel headers in linux-libc-dev (no fix published) |
+| [KSV-0021](https://osv.dev/vulnerability/KSV-0021) | by design, generated charts run in group 0 so b19 images start under any uid |
+| [KSV-0116](https://osv.dev/vulnerability/KSV-0116) | by design, generated charts run in group 0 so b19 images start under any uid |
