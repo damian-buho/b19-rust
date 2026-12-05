@@ -771,5 +771,21 @@ depends on an upstream release, or the advisory does not apply to this project):
 | [CVE-2026-139795](https://nvd.nist.gov/vuln/detail/CVE-2026-139795) | unfixable kernel headers in linux-libc-dev (no fix published) |
 | [CVE-2026-139799](https://nvd.nist.gov/vuln/detail/CVE-2026-139799) | unfixable kernel headers in linux-libc-dev (no fix published) |
 | [CVE-2026-139801](https://nvd.nist.gov/vuln/detail/CVE-2026-139801) | unfixable kernel headers in linux-libc-dev (no fix published) |
+| [CVE-2026-142790](https://nvd.nist.gov/vuln/detail/CVE-2026-142790) | unfixable kernel headers in linux-libc-dev (no fix published) |
+| [CVE-2026-142801](https://nvd.nist.gov/vuln/detail/CVE-2026-142801) | unfixable kernel headers in linux-libc-dev (no fix published) |
+| [CVE-2026-142808](https://nvd.nist.gov/vuln/detail/CVE-2026-142808) | unfixable kernel headers in linux-libc-dev (no fix published) |
+| [CVE-2026-142814](https://nvd.nist.gov/vuln/detail/CVE-2026-142814) | unfixable kernel headers in linux-libc-dev (no fix published) |
+| [CVE-2026-142815](https://nvd.nist.gov/vuln/detail/CVE-2026-142815) | unfixable kernel headers in linux-libc-dev (no fix published) |
+| [CVE-2026-142820](https://nvd.nist.gov/vuln/detail/CVE-2026-142820) | unfixable kernel headers in linux-libc-dev (no fix published) |
+| [CVE-2026-142844](https://nvd.nist.gov/vuln/detail/CVE-2026-142844) | unfixable kernel headers in linux-libc-dev (no fix published) |
+| [CVE-2026-142854](https://nvd.nist.gov/vuln/detail/CVE-2026-142854) | unfixable kernel headers in linux-libc-dev (no fix published) |
+| [CVE-2026-142870](https://nvd.nist.gov/vuln/detail/CVE-2026-142870) | unfixable kernel headers in linux-libc-dev (no fix published) |
+| [CVE-2026-142901](https://nvd.nist.gov/vuln/detail/CVE-2026-142901) | unfixable kernel headers in linux-libc-dev (no fix published) |
+| [CVE-2026-142907](https://nvd.nist.gov/vuln/detail/CVE-2026-142907) | unfixable kernel headers in linux-libc-dev (no fix published) |
+| [CVE-2026-142910](https://nvd.nist.gov/vuln/detail/CVE-2026-142910) | unfixable kernel headers in linux-libc-dev (no fix published) |
+| [CVE-2026-142913](https://nvd.nist.gov/vuln/detail/CVE-2026-142913) | unfixable kernel headers in linux-libc-dev (no fix published) |
+| [CVE-2026-142918](https://nvd.nist.gov/vuln/detail/CVE-2026-142918) | unfixable kernel headers in linux-libc-dev (no fix published) |
+| [CVE-2026-142924](https://nvd.nist.gov/vuln/detail/CVE-2026-142924) | unfixable kernel headers in linux-libc-dev (no fix published) |
+| [CVE-2026-142930](https://nvd.nist.gov/vuln/detail/CVE-2026-142930) | unfixable kernel headers in linux-libc-dev (no fix published) |
 | [KSV-0021](https://avd.aquasec.com/misconfig/ksv-0021) | by design, generated charts run in group 0 so b19 images start under any uid |
 | [KSV-0116](https://avd.aquasec.com/misconfig/ksv-0116) | by design, generated charts run in group 0 so b19 images start under any uid |
