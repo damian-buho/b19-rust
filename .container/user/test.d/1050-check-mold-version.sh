@@ -6,7 +6,7 @@
 
 set -eou pipefail
 
-ACTUAL=$(mold --version | grep -oP -m1 '\d+(?:\.\d+)+')
+ACTUAL=$(grep --only-matching --perl-regexp --max-count=1 '\d+(?:\.\d+)+' < <(mold --version))
 EXPECTED=$(decomment < /deps/mold/version.deps)
 
 if [ "${ACTUAL}" != "${EXPECTED}" ]
