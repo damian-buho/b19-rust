@@ -10,8 +10,8 @@ apiVersion: v2
 name: rust
 description: Rust toolchain with cross-compilation for GNU and musl
 type: application
-version: 0.8.1
-appVersion: 0.8.1
+version: 0.8.2
+appVersion: 0.8.2
 kubeVersion: '>=1.30.0-0'
 sources:
   - https://kiota.ch/b19/rust
@@ -29,5 +29,5 @@ dependencies:
 annotations:
   artifacthub.io/images: |
     - name: rust
-      image: docker.io/damianbuho/b19-rust:0.8.1-gnu
+      image: docker.io/damianbuho/b19-rust:0.8.2-gnu
   artifacthub.io/license: MIT

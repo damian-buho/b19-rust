@@ -28,7 +28,7 @@ contact:
     website: https://dbuho.me
 license: MIT
 repository-code: https://kiota.ch/b19/rust
-version: 0.8.1
+version: 0.8.2
 date-released: "2026-12-08"
 keywords:
   - rust
