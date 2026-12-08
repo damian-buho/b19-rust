@@ -9,7 +9,7 @@
   # shellcheck source=/dev/null
   . b19-i18n
 
-  TESTDIR=$(mktemp -d)
+  TESTDIR="$(mktemp -d -p "${B19_HOME}")"
   trap 'rm -rf "${TESTDIR}"' EXIT
 
   # rustc direct
